@@ -1,0 +1,1 @@
+2026-12-01 12:41:44 | CRITICAL | STALE_LOGS | Process alive but log is 20s old (limit 10s): possible hang

@@ -1,0 +1,4 @@
+2026-12-01 08:21:41 | CRITICAL | CPU_HIGH | CPU 100.0% >= 90%
+2026-12-01 08:27:59 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1343
+2026-12-01 08:32:11 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=322 reason=POSITION_LIMIT
+2026-12-01 08:34:14 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2676

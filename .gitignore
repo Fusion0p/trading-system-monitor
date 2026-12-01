@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+# runtime output
+trading_app/logs/*
+!trading_app/logs/.gitkeep
+alerts/*
+!alerts/.gitkeep
+reports/*
+!reports/.gitkeep
+# keep curated demo output committed in docs/

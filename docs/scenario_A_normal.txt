@@ -1,0 +1,10 @@
+Monitoring (every 5s). Alerts -> /home/shrey_bhardwaj/projects/trading-system-monitor/alerts/alerts.log. Ctrl+C to stop.
+[08:18:21] RUNNING     PID 14698  CPU 0.0%    MEM 17.1 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:18:26] RUNNING     PID 14698  CPU 0.0%    MEM 17.1 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:18:31] RUNNING     PID 14698  CPU 0.0%    MEM 17.1 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:18:36] RUNNING     PID 14698  CPU 0.0%    MEM 17.1 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:18:41] RUNNING     PID 14698  CPU 0.0%    MEM 17.1 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:18:46] RUNNING     PID 14698  CPU 0.0%    MEM 17.1 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:18:51] RUNNING     PID 14698  CPU 0.0%    MEM 17.1 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:18:56] RUNNING     PID 14698  CPU 1.0%    MEM 17.1 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:19:01] RUNNING     PID 14698  CPU 0.0%    MEM 17.1 MB    log-age 1s    new: ERR=0 CRIT=0

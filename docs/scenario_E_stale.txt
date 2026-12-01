@@ -1,0 +1,22 @@
+Monitoring (every 4s). Alerts -> /home/shrey_bhardwaj/projects/trading-system-monitor/alerts/alerts.log. Ctrl+C to stop.
+[12:41:43] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 20s   new: ERR=0 CRIT=0
+  [ALERT] CRITICAL STALE_LOGS - Process alive but log is 20s old (limit 10s): possible hang
+[12:41:47] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 24s   new: ERR=0 CRIT=0
+[12:41:51] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 28s   new: ERR=0 CRIT=0
+[12:41:55] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 32s   new: ERR=0 CRIT=0
+[12:41:59] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 36s   new: ERR=0 CRIT=0
+[12:42:03] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 40s   new: ERR=0 CRIT=0
+[12:42:07] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 44s   new: ERR=0 CRIT=0
+[12:42:11] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 48s   new: ERR=0 CRIT=0
+[12:42:15] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 52s   new: ERR=0 CRIT=0
+[12:42:19] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 56s   new: ERR=0 CRIT=0
+[12:42:23] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 60s   new: ERR=0 CRIT=0
+[12:42:27] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 64s   new: ERR=0 CRIT=0
+[12:42:31] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 68s   new: ERR=0 CRIT=0
+[12:42:35] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 72s   new: ERR=0 CRIT=0
+[12:42:39] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 76s   new: ERR=0 CRIT=0
+[12:42:43] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 80s   new: ERR=0 CRIT=0
+[12:42:47] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 84s   new: ERR=0 CRIT=0
+[12:42:51] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 88s   new: ERR=0 CRIT=0
+[12:42:55] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 92s   new: ERR=0 CRIT=0
+[12:42:59] RUNNING     PID 15307  CPU 0.0%    MEM 17.0 MB    log-age 96s   new: ERR=0 CRIT=0

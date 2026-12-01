@@ -1,0 +1,815 @@
+Monitoring (every 3s). Alerts -> /home/shrey_bhardwaj/projects/trading-system-monitor/alerts/alerts.log. Ctrl+C to stop.
+[08:21:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+  [ALERT] CRITICAL CPU_HIGH - CPU 100.0% >= 90%
+[08:21:43] RUNNING     PID 14743  CPU 101.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:21:46] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:21:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:21:52] RUNNING     PID 14743  CPU 101.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:21:55] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:21:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:01] RUNNING     PID 14743  CPU 101.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:13] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:16] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:22] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:25] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:28] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:31] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:37] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:46] RUNNING     PID 14743  CPU 99.9%   MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:52] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:55] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:22:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:01] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:13] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:16] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:22] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:25] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:28] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:31] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:37] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:46] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:52] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:55] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:23:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:01] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:13] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:16] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:22] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:25] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:28] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:31] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:37] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:46] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:52] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:55] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:24:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:01] RUNNING     PID 14743  CPU 99.9%   MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:13] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:16] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:22] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:25] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:28] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:31] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:37] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:46] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:52] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:55] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:25:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:01] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:13] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:16] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:22] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:25] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:28] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:31] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:37] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:46] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:52] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:55] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:26:58] RUNNING     PID 14743  CPU 99.9%   MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:01] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:13] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:16] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:22] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:25] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:28] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:31] RUNNING     PID 14743  CPU 101.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:37] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:40] RUNNING     PID 14743  CPU 101.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:46] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:52] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:55] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:27:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1343
+[08:28:01] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:13] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:16] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:22] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:25] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:28] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:31] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:37] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:46] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:52] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:55] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:28:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:01] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:13] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:16] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:22] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:25] RUNNING     PID 14743  CPU 101.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:28] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:31] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:37] RUNNING     PID 14743  CPU 99.9%   MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:46] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:52] RUNNING     PID 14743  CPU 101.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:55] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:29:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:30:01] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 1s    new: ERR=0 CRIT=0
+[08:30:04] RUNNING     PID 14743  CPU 99.9%   MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:13] RUNNING     PID 14743  CPU 99.9%   MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:16] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:22] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:25] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:28] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:31] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:37] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:46] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:52] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:55] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:30:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:01] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:07] RUNNING     PID 14743  CPU 101.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:10] RUNNING     PID 14743  CPU 101.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:13] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:16] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:22] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:25] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:28] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:31] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:37] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:46] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:52] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:55] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:31:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:01] RUNNING     PID 14743  CPU 101.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=322 reason=POSITION_LIMIT
+[08:32:13] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:16] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:22] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:25] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:28] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:31] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:37] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:46] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:52] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:55] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:32:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:01] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:13] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:16] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:22] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:25] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:28] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:31] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:34] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:37] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:40] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:43] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:46] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:49] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:52] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:55] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:33:58] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:34:01] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:34:04] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:34:07] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:34:10] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:34:13] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2676
+[08:34:16] RUNNING     PID 14743  CPU 99.0%   MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:34:19] RUNNING     PID 14743  CPU 100.0%  MEM 16.9 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:34:22] RUNNING     PID 14743  CPU n/a     MEM n/a        log-age 0s    new: ERR=0 CRIT=0
+  [ALERT] INFO     CPU_HIGH - RESOLVED: condition cleared
+[08:34:25] STOPPED     PID -      CPU n/a     MEM n/a        log-age 2s    new: ERR=0 CRIT=0
+  [ALERT] WARNING  STOPPED - Simulator stopped cleanly. Confirm this was intentional
+[08:34:27] STOPPED     PID -      CPU n/a     MEM n/a        log-age 4s    new: ERR=0 CRIT=0
+[08:34:29] STOPPED     PID -      CPU n/a     MEM n/a        log-age 6s    new: ERR=0 CRIT=0
+[08:34:31] STOPPED     PID -      CPU n/a     MEM n/a        log-age 8s    new: ERR=0 CRIT=0
+[08:34:33] STOPPED     PID -      CPU n/a     MEM n/a        log-age 10s   new: ERR=0 CRIT=0
+[08:34:35] STOPPED     PID -      CPU n/a     MEM n/a        log-age 12s   new: ERR=0 CRIT=0
+[08:34:37] STOPPED     PID -      CPU n/a     MEM n/a        log-age 14s   new: ERR=0 CRIT=0
+[08:34:39] STOPPED     PID -      CPU n/a     MEM n/a        log-age 16s   new: ERR=0 CRIT=0
+[08:34:41] STOPPED     PID -      CPU n/a     MEM n/a        log-age 18s   new: ERR=0 CRIT=0
+[08:34:43] STOPPED     PID -      CPU n/a     MEM n/a        log-age 20s   new: ERR=0 CRIT=0
+[08:34:45] STOPPED     PID -      CPU n/a     MEM n/a        log-age 22s   new: ERR=0 CRIT=0
+[08:34:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] INFO     STOPPED - RESOLVED: condition cleared
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 5382 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=0 reason=POSITION_LIMIT
+[08:34:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=2 reason=EXCHANGE_TIMEOUT
+[08:34:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7297 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=3 reason=POSITION_LIMIT
+[08:34:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=4 reason=EXCHANGE_TIMEOUT
+[08:34:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:35:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=5 reason=POSITION_LIMIT
+[08:35:05] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=5 reason=EXCHANGE_TIMEOUT
+[08:35:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+[08:35:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:35:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=12 reason=POSITION_LIMIT
+[08:35:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=13 reason=EXCHANGE_TIMEOUT
+[08:35:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=1157
+[08:35:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=2
+  [ALERT] CRITICAL LOG_CRITICAL - 2 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7219 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=19 reason=POSITION_LIMIT
+[08:35:26] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=20 reason=EXCHANGE_TIMEOUT
+[08:35:29] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:35:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=24 reason=POSITION_LIMIT
+[08:35:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2529
+[08:35:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=25 reason=EXCHANGE_TIMEOUT
+[08:35:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=27 reason=POSITION_LIMIT
+[08:35:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=481
+[08:35:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1729
+[08:35:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=29 reason=EXCHANGE_TIMEOUT
+[08:35:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:35:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=31 reason=POSITION_LIMIT
+[08:35:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+[08:36:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:36:05] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=36 reason=EXCHANGE_TIMEOUT
+[08:36:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:36:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=2
+  [ALERT] CRITICAL LOG_CRITICAL - 2 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6910 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2976
+[08:36:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:36:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=42 reason=EXCHANGE_TIMEOUT
+[08:36:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=907
+[08:36:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:36:26] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=44 reason=POSITION_LIMIT
+[08:36:29] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:36:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=809
+[08:36:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=51 reason=POSITION_LIMIT
+[08:36:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=51 reason=POSITION_LIMIT
+[08:36:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:36:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3167 ms
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=55 reason=POSITION_LIMIT
+[08:36:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1423
+[08:36:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2059 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=1009
+[08:36:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=58 reason=POSITION_LIMIT
+[08:36:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:36:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:37:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6736 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1250
+[08:37:05] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2419
+[08:37:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: ORDER_REJECTED id=64 reason=EXCHANGE_TIMEOUT
+[08:37:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:37:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=66 reason=EXCHANGE_TIMEOUT
+[08:37:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2278
+[08:37:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:37:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1686
+[08:37:26] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=525
+[08:37:29] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2798
+[08:37:32] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=75 reason=POSITION_LIMIT
+[08:37:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=78 reason=POSITION_LIMIT
+[08:37:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:37:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=81 reason=POSITION_LIMIT
+[08:37:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=352
+[08:37:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=85 reason=POSITION_LIMIT
+[08:37:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=87 reason=EXCHANGE_TIMEOUT
+[08:37:53] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=87 reason=EXCHANGE_TIMEOUT
+[08:37:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=90 reason=EXCHANGE_TIMEOUT
+[08:37:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=90 reason=POSITION_LIMIT
+[08:38:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=90 reason=EXCHANGE_TIMEOUT
+[08:38:05] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=90 reason=POSITION_LIMIT
+[08:38:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2947
+[08:38:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 4068 ms
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=94 reason=EXCHANGE_TIMEOUT
+[08:38:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=639
+[08:38:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1229
+[08:38:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=460
+[08:38:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=1581
+[08:38:26] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=102 reason=POSITION_LIMIT
+[08:38:29] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:38:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:38:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=107 reason=POSITION_LIMIT
+[08:38:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=929
+[08:38:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:38:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:38:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:38:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2184
+[08:38:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:38:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:38:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:39:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=117 reason=EXCHANGE_TIMEOUT
+[08:39:05] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2538
+[08:39:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+[08:39:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2502
+[08:39:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=123 reason=EXCHANGE_TIMEOUT
+[08:39:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=246
+[08:39:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=126 reason=POSITION_LIMIT
+[08:39:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=127 reason=EXCHANGE_TIMEOUT
+[08:39:26] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2953 ms
+[08:39:29] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:39:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=133 reason=POSITION_LIMIT
+[08:39:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2234
+[08:39:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3712 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=443
+[08:39:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:39:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: ORDER_REJECTED id=138 reason=EXCHANGE_TIMEOUT
+[08:39:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=997
+[08:39:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7034 ms
+[08:39:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: ORDER_REJECTED id=141 reason=EXCHANGE_TIMEOUT
+[08:39:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=781
+[08:39:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2269
+[08:40:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:40:05] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3260 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2375
+[08:40:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=147 reason=POSITION_LIMIT
+[08:40:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2881
+[08:40:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2491 ms
+[08:40:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=960
+[08:40:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=152 reason=POSITION_LIMIT
+[08:40:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=820
+[08:40:26] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=153 reason=EXCHANGE_TIMEOUT
+[08:40:29] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=155 reason=EXCHANGE_TIMEOUT
+[08:40:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:40:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=159 reason=EXCHANGE_TIMEOUT
+[08:40:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=160 reason=EXCHANGE_TIMEOUT
+[08:40:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=369
+[08:40:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: ORDER_REJECTED id=163 reason=EXCHANGE_TIMEOUT
+[08:40:47] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=166 reason=POSITION_LIMIT
+[08:40:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=166 reason=POSITION_LIMIT
+[08:40:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=169 reason=EXCHANGE_TIMEOUT
+[08:40:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=463
+[08:40:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=169 reason=POSITION_LIMIT
+[08:41:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:41:05] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+[08:41:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: RISK_CHECK_FAILED id=176 reason=POSITION_LIMIT
+[08:41:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:41:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=177 reason=POSITION_LIMIT
+[08:41:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:41:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+[08:41:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:41:26] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2062
+[08:41:29] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:41:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6079 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=188 reason=EXCHANGE_TIMEOUT
+[08:41:35] RUNNING     PID 14828  CPU 2.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:41:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=194 reason=EXCHANGE_TIMEOUT
+[08:41:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+[08:41:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=197 reason=POSITION_LIMIT
+[08:41:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=200 reason=EXCHANGE_TIMEOUT
+[08:41:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=201 reason=POSITION_LIMIT
+[08:41:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=201 reason=EXCHANGE_TIMEOUT
+[08:41:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:41:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3097 ms
+[08:42:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+[08:42:05] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=950
+[08:42:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=208 reason=EXCHANGE_TIMEOUT
+[08:42:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=208 reason=EXCHANGE_TIMEOUT
+[08:42:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=210 reason=EXCHANGE_TIMEOUT
+[08:42:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1211
+[08:42:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:42:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1967
+[08:42:26] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7763 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1324
+[08:42:29] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=214 reason=POSITION_LIMIT
+[08:42:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=215 reason=EXCHANGE_TIMEOUT
+[08:42:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=219 reason=EXCHANGE_TIMEOUT
+[08:42:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=220 reason=EXCHANGE_TIMEOUT
+[08:42:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2803 ms
+[08:42:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:42:47] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=223 reason=EXCHANGE_TIMEOUT
+[08:42:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:42:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=228 reason=EXCHANGE_TIMEOUT
+[08:42:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:42:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=230 reason=EXCHANGE_TIMEOUT
+[08:43:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1216
+[08:43:05] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+[08:43:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:43:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 4583 ms
+[08:43:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=236 reason=POSITION_LIMIT
+[08:43:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=2
+  [ALERT] CRITICAL LOG_CRITICAL - 2 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2286 ms
+[08:43:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=1718
+[08:43:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=240 reason=POSITION_LIMIT
+[08:43:26] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: ORDER_REJECTED id=243 reason=EXCHANGE_TIMEOUT
+[08:43:29] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:43:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2184
+[08:43:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=248 reason=EXCHANGE_TIMEOUT
+[08:43:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7882 ms
+[08:43:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2568 ms
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=253 reason=POSITION_LIMIT
+[08:43:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=338
+[08:43:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=253 reason=POSITION_LIMIT
+[08:43:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6947 ms
+[08:43:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2706
+[08:43:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:43:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: ORDER_REJECTED id=257 reason=EXCHANGE_TIMEOUT
+[08:44:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=258 reason=EXCHANGE_TIMEOUT
+[08:44:05] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:44:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=260 reason=POSITION_LIMIT
+[08:44:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2631 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=262 reason=POSITION_LIMIT
+[08:44:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=263 reason=EXCHANGE_TIMEOUT
+[08:44:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2112
+[08:44:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:44:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2205
+[08:44:26] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1273
+[08:44:29] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:44:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:44:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2124
+[08:44:38] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2577
+[08:44:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=277 reason=EXCHANGE_TIMEOUT
+[08:44:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:44:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:44:50] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 5459 ms
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=280 reason=POSITION_LIMIT
+[08:44:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=885
+[08:44:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:44:59] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2442
+[08:45:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=286 reason=POSITION_LIMIT
+[08:45:05] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=2
+  [ALERT] CRITICAL LOG_CRITICAL - 2 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6950 ms
+[08:45:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=288 reason=POSITION_LIMIT
+[08:45:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=289 reason=EXCHANGE_TIMEOUT
+[08:45:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=289 reason=POSITION_LIMIT
+[08:45:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:45:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=294 reason=EXCHANGE_TIMEOUT
+[08:45:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 4872 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=295 reason=EXCHANGE_TIMEOUT
+[08:45:26] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 5845 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=296 reason=EXCHANGE_TIMEOUT
+[08:45:29] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=297 reason=EXCHANGE_TIMEOUT
+[08:45:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:45:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=298 reason=EXCHANGE_TIMEOUT
+[08:45:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:45:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=848
+[08:45:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=301 reason=EXCHANGE_TIMEOUT
+[08:45:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=303 reason=POSITION_LIMIT
+[08:45:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=304 reason=EXCHANGE_TIMEOUT
+[08:45:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=305 reason=POSITION_LIMIT
+[08:45:56] RUNNING     PID 14828  CPU 2.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2776
+[08:45:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=310 reason=EXCHANGE_TIMEOUT
+[08:46:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=1477
+[08:46:05] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=1052
+[08:46:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3316 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=317 reason=EXCHANGE_TIMEOUT
+[08:46:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=319 reason=POSITION_LIMIT
+[08:46:14] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=320 reason=EXCHANGE_TIMEOUT
+[08:46:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:46:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=324 reason=POSITION_LIMIT
+[08:46:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=1568
+[08:46:26] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=327 reason=POSITION_LIMIT
+[08:46:29] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2085
+[08:46:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2670
+[08:46:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+[08:46:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:46:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:46:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1634
+[08:46:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6834 ms
+[08:46:50] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=341 reason=POSITION_LIMIT
+[08:46:53] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 8708 ms
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=342 reason=POSITION_LIMIT
+[08:46:56] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=345 reason=EXCHANGE_TIMEOUT
+[08:46:59] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=628
+[08:47:02] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=348 reason=POSITION_LIMIT
+[08:47:05] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7686 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=348 reason=POSITION_LIMIT
+[08:47:08] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=350 reason=EXCHANGE_TIMEOUT
+[08:47:11] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3078 ms
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=352 reason=EXCHANGE_TIMEOUT
+[08:47:14] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=354 reason=POSITION_LIMIT
+[08:47:17] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=356 reason=POSITION_LIMIT
+[08:47:20] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1542
+[08:47:23] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=604
+[08:47:26] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+[08:47:29] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=361 reason=POSITION_LIMIT
+[08:47:32] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=362 reason=POSITION_LIMIT
+[08:47:35] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:47:38] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=366 reason=EXCHANGE_TIMEOUT
+[08:47:41] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=368 reason=POSITION_LIMIT
+[08:47:44] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=370 reason=POSITION_LIMIT
+[08:47:47] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:47:51] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2124
+[08:47:54] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: RISK_CHECK_FAILED id=374 reason=POSITION_LIMIT
+[08:47:57] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3327 ms
+[08:48:00] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1559
+[08:48:03] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=375 reason=POSITION_LIMIT
+[08:48:06] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=3 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 3 new ERROR log line(s); latest: ORDER_REJECTED id=377 reason=EXCHANGE_TIMEOUT
+[08:48:09] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[08:48:12] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=378 reason=POSITION_LIMIT
+[08:48:15] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=380 reason=POSITION_LIMIT
+[08:48:18] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: ORDER_REJECTED id=382 reason=EXCHANGE_TIMEOUT
+[08:48:21] RUNNING     PID 14828  CPU 1.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=384 reason=EXCHANGE_TIMEOUT
+[08:48:24] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6481 ms
+[08:48:27] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=2 CRIT=1
+  [ALERT] CRITICAL LOG_CRITICAL - 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+  [ALERT] ERROR    LOG_ERROR - 2 new ERROR log line(s); latest: ORDER_REJECTED id=387 reason=EXCHANGE_TIMEOUT
+[08:48:30] RUNNING     PID 14828  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=1 CRIT=0
+  [ALERT] ERROR    LOG_ERROR - 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2364
+[08:48:33] STOPPED     PID -      CPU n/a     MEM n/a        log-age 0s    new: ERR=0 CRIT=0
+  [ALERT] WARNING  STOPPED - Simulator stopped cleanly. Confirm this was intentional
+[08:48:35] STOPPED     PID -      CPU n/a     MEM n/a        log-age 2s    new: ERR=0 CRIT=0
+[08:48:37] STOPPED     PID -      CPU n/a     MEM n/a        log-age 4s    new: ERR=0 CRIT=0
+[08:48:39] STOPPED     PID -      CPU n/a     MEM n/a        log-age 6s    new: ERR=0 CRIT=0
+[08:48:41] STOPPED     PID -      CPU n/a     MEM n/a        log-age 8s    new: ERR=0 CRIT=0

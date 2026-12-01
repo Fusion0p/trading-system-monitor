@@ -1,0 +1,29 @@
+Log file : /home/shrey_bhardwaj/projects/trading-system-monitor/trading_app/logs/simulator.log
+Lines    : 1554 parsed, 0 unparsed (e.g. traceback lines)
+Last log : 2026-12-01 08:46:55
+
+Level counts
+  INFO        1073
+  WARNING      156
+  ERROR        263
+  CRITICAL      62
+  ERROR+CRITICAL rate: 20.91% of lines
+
+Most frequent ERROR/CRITICAL patterns
+    89x  ERROR    RISK_CHECK_FAILED id=N reason=POSITION_LIMIT
+    85x  ERROR    ORDER_REJECTED id=N reason=EXCHANGE_TIMEOUT
+    32x  CRITICAL RISK_ENGINE_UNRESPONSIVE no heartbeat for N ms
+    30x  CRITICAL FEED_DISCONNECTED primary market data feed lost
+    28x  ERROR    MARKET_DATA_GAP symbol=MSFT gap_ms=N
+
+Last 10 ERROR/CRITICAL events
+  2026-12-01 08:46:30  ERROR    MARKET_DATA_GAP symbol=AAPL gap_ms=2085
+  2026-12-01 08:46:32  ERROR    RISK_CHECK_FAILED id=331 reason=POSITION_LIMIT
+  2026-12-01 08:46:33  ERROR    MARKET_DATA_GAP symbol=EURUSD gap_ms=2670
+  2026-12-01 08:46:34  CRITICAL FEED_DISCONNECTED primary market data feed lost
+  2026-12-01 08:46:44  ERROR    MARKET_DATA_GAP symbol=ES_FUT gap_ms=1634
+  2026-12-01 08:46:47  CRITICAL RISK_ENGINE_UNRESPONSIVE no heartbeat for 6834 ms
+  2026-12-01 08:46:50  ERROR    RISK_CHECK_FAILED id=341 reason=POSITION_LIMIT
+  2026-12-01 08:46:52  ERROR    MARKET_DATA_GAP symbol=EURUSD gap_ms=698
+  2026-12-01 08:46:53  ERROR    RISK_CHECK_FAILED id=342 reason=POSITION_LIMIT
+  2026-12-01 08:46:54  CRITICAL RISK_ENGINE_UNRESPONSIVE no heartbeat for 8708 ms

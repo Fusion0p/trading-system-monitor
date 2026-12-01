@@ -1,0 +1,38 @@
+Monitoring (every 3s). Alerts -> /home/shrey_bhardwaj/projects/trading-system-monitor/alerts/alerts.log. Ctrl+C to stop.
+[12:39:44] RUNNING     PID 15259  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[12:39:47] RUNNING     PID 15259  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[12:39:50] RUNNING     PID 15259  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[12:39:53] RUNNING     PID 15259  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[12:39:56] RUNNING     PID 15259  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[12:39:59] RUNNING     PID 15259  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[12:40:02] RUNNING     PID 15259  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[12:40:05] RUNNING     PID 15259  CPU 0.0%    MEM 17.1 MB    log-age 0s    new: ERR=0 CRIT=0
+[12:40:08] RUNNING     PID 15259  CPU n/a     MEM n/a        log-age 1s    new: ERR=0 CRIT=0
+[12:40:11] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 3s    new: ERR=0 CRIT=0
+  [ALERT] CRITICAL PROCESS_DOWN - Simulator PID 15259 is gone but its PID file remains: unexpected termination
+[12:40:13] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 5s    new: ERR=0 CRIT=0
+[12:40:15] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 7s    new: ERR=0 CRIT=0
+[12:40:17] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 9s    new: ERR=0 CRIT=0
+[12:40:19] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 11s   new: ERR=0 CRIT=0
+[12:40:21] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 13s   new: ERR=0 CRIT=0
+[12:40:23] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 15s   new: ERR=0 CRIT=0
+[12:40:25] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 17s   new: ERR=0 CRIT=0
+[12:40:27] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 19s   new: ERR=0 CRIT=0
+[12:40:29] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 21s   new: ERR=0 CRIT=0
+[12:40:31] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 23s   new: ERR=0 CRIT=0
+[12:40:33] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 25s   new: ERR=0 CRIT=0
+[12:40:35] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 27s   new: ERR=0 CRIT=0
+[12:40:37] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 29s   new: ERR=0 CRIT=0
+[12:40:39] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 31s   new: ERR=0 CRIT=0
+[12:40:41] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 33s   new: ERR=0 CRIT=0
+[12:40:43] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 35s   new: ERR=0 CRIT=0
+[12:40:45] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 37s   new: ERR=0 CRIT=0
+[12:40:47] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 39s   new: ERR=0 CRIT=0
+[12:40:49] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 41s   new: ERR=0 CRIT=0
+[12:40:52] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 43s   new: ERR=0 CRIT=0
+[12:40:54] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 45s   new: ERR=0 CRIT=0
+[12:40:56] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 47s   new: ERR=0 CRIT=0
+[12:40:58] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 49s   new: ERR=0 CRIT=0
+[12:41:00] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 51s   new: ERR=0 CRIT=0
+[12:41:02] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 53s   new: ERR=0 CRIT=0
+[12:41:04] CRASHED     PID 15259  CPU n/a     MEM n/a        log-age 55s   new: ERR=0 CRIT=0

@@ -1,0 +1,2 @@
+# No third-party packages needed: this project uses only the Python 3 standard library.
+# Requires Python 3.8+ on Linux (it reads /proc, so it will not run on Windows or macOS directly).

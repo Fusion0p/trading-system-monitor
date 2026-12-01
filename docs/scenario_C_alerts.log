@@ -1,0 +1,263 @@
+2026-12-01 08:34:48 | INFO | STOPPED | RESOLVED: condition cleared
+2026-12-01 08:34:48 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 5382 ms
+2026-12-01 08:34:48 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=0 reason=POSITION_LIMIT
+2026-12-01 08:34:51 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=2 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:34:54 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7297 ms
+2026-12-01 08:34:54 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=3 reason=POSITION_LIMIT
+2026-12-01 08:34:57 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=4 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:35:03 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=5 reason=POSITION_LIMIT
+2026-12-01 08:35:06 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=5 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:35:09 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:35:15 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=12 reason=POSITION_LIMIT
+2026-12-01 08:35:18 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=13 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:35:21 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=1157
+2026-12-01 08:35:24 | CRITICAL | LOG_CRITICAL | 2 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7219 ms
+2026-12-01 08:35:24 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=19 reason=POSITION_LIMIT
+2026-12-01 08:35:27 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=20 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:35:33 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=24 reason=POSITION_LIMIT
+2026-12-01 08:35:36 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2529
+2026-12-01 08:35:39 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:35:39 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=25 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:35:42 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=27 reason=POSITION_LIMIT
+2026-12-01 08:35:45 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=481
+2026-12-01 08:35:48 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1729
+2026-12-01 08:35:51 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=29 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:35:57 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=31 reason=POSITION_LIMIT
+2026-12-01 08:36:00 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:36:06 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=36 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:36:12 | CRITICAL | LOG_CRITICAL | 2 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6910 ms
+2026-12-01 08:36:12 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2976
+2026-12-01 08:36:18 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=42 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:36:21 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=907
+2026-12-01 08:36:27 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=44 reason=POSITION_LIMIT
+2026-12-01 08:36:33 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=809
+2026-12-01 08:36:36 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:36:36 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=51 reason=POSITION_LIMIT
+2026-12-01 08:36:39 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=51 reason=POSITION_LIMIT
+2026-12-01 08:36:45 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3167 ms
+2026-12-01 08:36:45 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=55 reason=POSITION_LIMIT
+2026-12-01 08:36:48 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1423
+2026-12-01 08:36:51 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2059 ms
+2026-12-01 08:36:51 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=1009
+2026-12-01 08:36:54 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=58 reason=POSITION_LIMIT
+2026-12-01 08:37:03 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6736 ms
+2026-12-01 08:37:03 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1250
+2026-12-01 08:37:06 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2419
+2026-12-01 08:37:09 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: ORDER_REJECTED id=64 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:37:15 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=66 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:37:18 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2278
+2026-12-01 08:37:24 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1686
+2026-12-01 08:37:27 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=525
+2026-12-01 08:37:30 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2798
+2026-12-01 08:37:33 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=75 reason=POSITION_LIMIT
+2026-12-01 08:37:36 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:37:36 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=78 reason=POSITION_LIMIT
+2026-12-01 08:37:42 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=81 reason=POSITION_LIMIT
+2026-12-01 08:37:45 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=352
+2026-12-01 08:37:48 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=85 reason=POSITION_LIMIT
+2026-12-01 08:37:51 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=87 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:37:54 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=87 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:37:57 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=90 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:38:00 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=90 reason=POSITION_LIMIT
+2026-12-01 08:38:03 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=90 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:38:06 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=90 reason=POSITION_LIMIT
+2026-12-01 08:38:09 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2947
+2026-12-01 08:38:12 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 4068 ms
+2026-12-01 08:38:12 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=94 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:38:15 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=639
+2026-12-01 08:38:18 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1229
+2026-12-01 08:38:21 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:38:21 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=460
+2026-12-01 08:38:24 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=1581
+2026-12-01 08:38:27 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=102 reason=POSITION_LIMIT
+2026-12-01 08:38:36 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=107 reason=POSITION_LIMIT
+2026-12-01 08:38:39 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:38:39 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=929
+2026-12-01 08:38:51 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:38:51 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2184
+2026-12-01 08:39:03 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:39:03 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=117 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:39:06 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2538
+2026-12-01 08:39:09 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:39:12 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2502
+2026-12-01 08:39:15 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=123 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:39:18 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=246
+2026-12-01 08:39:21 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:39:21 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=126 reason=POSITION_LIMIT
+2026-12-01 08:39:24 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:39:24 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=127 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:39:27 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2953 ms
+2026-12-01 08:39:33 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=133 reason=POSITION_LIMIT
+2026-12-01 08:39:36 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:39:36 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2234
+2026-12-01 08:39:39 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3712 ms
+2026-12-01 08:39:39 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=443
+2026-12-01 08:39:45 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: ORDER_REJECTED id=138 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:39:48 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=997
+2026-12-01 08:39:51 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7034 ms
+2026-12-01 08:39:54 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: ORDER_REJECTED id=141 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:39:57 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=781
+2026-12-01 08:40:00 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2269
+2026-12-01 08:40:06 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3260 ms
+2026-12-01 08:40:06 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2375
+2026-12-01 08:40:09 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=147 reason=POSITION_LIMIT
+2026-12-01 08:40:12 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2881
+2026-12-01 08:40:15 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2491 ms
+2026-12-01 08:40:18 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=960
+2026-12-01 08:40:21 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=152 reason=POSITION_LIMIT
+2026-12-01 08:40:24 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=820
+2026-12-01 08:40:27 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=153 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:40:30 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=155 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:40:36 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=159 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:40:39 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=160 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:40:42 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=369
+2026-12-01 08:40:45 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: ORDER_REJECTED id=163 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:40:48 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=166 reason=POSITION_LIMIT
+2026-12-01 08:40:51 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:40:51 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=166 reason=POSITION_LIMIT
+2026-12-01 08:40:54 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=169 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:40:57 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=463
+2026-12-01 08:41:00 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=169 reason=POSITION_LIMIT
+2026-12-01 08:41:06 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:41:09 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: RISK_CHECK_FAILED id=176 reason=POSITION_LIMIT
+2026-12-01 08:41:15 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=177 reason=POSITION_LIMIT
+2026-12-01 08:41:21 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:41:27 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2062
+2026-12-01 08:41:33 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6079 ms
+2026-12-01 08:41:33 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=188 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:41:39 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=194 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:41:42 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:41:45 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=197 reason=POSITION_LIMIT
+2026-12-01 08:41:48 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=200 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:41:51 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=201 reason=POSITION_LIMIT
+2026-12-01 08:41:54 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:41:54 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=201 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:42:00 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3097 ms
+2026-12-01 08:42:03 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:42:06 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=950
+2026-12-01 08:42:09 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=208 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:42:12 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=208 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:42:15 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=210 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:42:18 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1211
+2026-12-01 08:42:24 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1967
+2026-12-01 08:42:27 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7763 ms
+2026-12-01 08:42:27 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1324
+2026-12-01 08:42:30 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=214 reason=POSITION_LIMIT
+2026-12-01 08:42:33 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=215 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:42:36 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=219 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:42:39 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:42:39 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=220 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:42:42 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2803 ms
+2026-12-01 08:42:48 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=223 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:42:54 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=228 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:43:00 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:43:00 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=230 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:43:03 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:43:03 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1216
+2026-12-01 08:43:06 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:43:12 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 4583 ms
+2026-12-01 08:43:15 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:43:15 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=236 reason=POSITION_LIMIT
+2026-12-01 08:43:18 | CRITICAL | LOG_CRITICAL | 2 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2286 ms
+2026-12-01 08:43:21 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=1718
+2026-12-01 08:43:24 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=240 reason=POSITION_LIMIT
+2026-12-01 08:43:27 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: ORDER_REJECTED id=243 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:43:33 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2184
+2026-12-01 08:43:36 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=248 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:43:39 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7882 ms
+2026-12-01 08:43:42 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2568 ms
+2026-12-01 08:43:42 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=253 reason=POSITION_LIMIT
+2026-12-01 08:43:45 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=338
+2026-12-01 08:43:48 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=253 reason=POSITION_LIMIT
+2026-12-01 08:43:51 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6947 ms
+2026-12-01 08:43:54 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2706
+2026-12-01 08:44:00 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: ORDER_REJECTED id=257 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:44:03 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=258 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:44:09 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=260 reason=POSITION_LIMIT
+2026-12-01 08:44:12 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 2631 ms
+2026-12-01 08:44:12 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=262 reason=POSITION_LIMIT
+2026-12-01 08:44:15 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=263 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:44:18 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:44:18 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2112
+2026-12-01 08:44:24 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2205
+2026-12-01 08:44:27 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1273
+2026-12-01 08:44:36 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2124
+2026-12-01 08:44:39 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2577
+2026-12-01 08:44:42 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=277 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:44:51 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 5459 ms
+2026-12-01 08:44:51 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=280 reason=POSITION_LIMIT
+2026-12-01 08:44:54 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=885
+2026-12-01 08:45:00 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=2442
+2026-12-01 08:45:03 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=286 reason=POSITION_LIMIT
+2026-12-01 08:45:06 | CRITICAL | LOG_CRITICAL | 2 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6950 ms
+2026-12-01 08:45:09 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=288 reason=POSITION_LIMIT
+2026-12-01 08:45:12 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=289 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:45:15 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=289 reason=POSITION_LIMIT
+2026-12-01 08:45:21 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=294 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:45:24 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 4872 ms
+2026-12-01 08:45:24 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=295 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:45:27 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 5845 ms
+2026-12-01 08:45:27 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=296 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:45:30 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=297 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:45:36 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=298 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:45:42 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=848
+2026-12-01 08:45:45 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=301 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:45:48 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=303 reason=POSITION_LIMIT
+2026-12-01 08:45:51 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=304 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:45:54 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=305 reason=POSITION_LIMIT
+2026-12-01 08:45:57 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:45:57 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2776
+2026-12-01 08:46:00 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=310 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:46:03 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=1477
+2026-12-01 08:46:06 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=1052
+2026-12-01 08:46:09 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3316 ms
+2026-12-01 08:46:09 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=317 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:46:12 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:46:12 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=319 reason=POSITION_LIMIT
+2026-12-01 08:46:15 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=320 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:46:21 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=324 reason=POSITION_LIMIT
+2026-12-01 08:46:24 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=1568
+2026-12-01 08:46:27 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=327 reason=POSITION_LIMIT
+2026-12-01 08:46:30 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2085
+2026-12-01 08:46:33 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=2670
+2026-12-01 08:46:36 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:46:45 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1634
+2026-12-01 08:46:48 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6834 ms
+2026-12-01 08:46:51 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=341 reason=POSITION_LIMIT
+2026-12-01 08:46:54 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 8708 ms
+2026-12-01 08:46:54 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=342 reason=POSITION_LIMIT
+2026-12-01 08:46:57 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=345 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:47:00 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=MSFT gap_ms=628
+2026-12-01 08:47:03 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=348 reason=POSITION_LIMIT
+2026-12-01 08:47:06 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 7686 ms
+2026-12-01 08:47:06 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=348 reason=POSITION_LIMIT
+2026-12-01 08:47:09 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=350 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:47:12 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3078 ms
+2026-12-01 08:47:12 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=352 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:47:15 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:47:15 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=354 reason=POSITION_LIMIT
+2026-12-01 08:47:18 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=356 reason=POSITION_LIMIT
+2026-12-01 08:47:21 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=1542
+2026-12-01 08:47:24 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=604
+2026-12-01 08:47:27 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:47:30 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=361 reason=POSITION_LIMIT
+2026-12-01 08:47:33 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=362 reason=POSITION_LIMIT
+2026-12-01 08:47:39 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=366 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:47:42 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=368 reason=POSITION_LIMIT
+2026-12-01 08:47:45 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=370 reason=POSITION_LIMIT
+2026-12-01 08:47:52 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=AAPL gap_ms=2124
+2026-12-01 08:47:55 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: RISK_CHECK_FAILED id=374 reason=POSITION_LIMIT
+2026-12-01 08:47:58 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3327 ms
+2026-12-01 08:48:01 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1559
+2026-12-01 08:48:01 | CRITICAL | LOG_CRITICAL | 27 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 3327 ms
+2026-12-01 08:48:01 | ERROR | LOG_ERROR | 116 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=EURUSD gap_ms=1559
+2026-12-01 08:48:04 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=375 reason=POSITION_LIMIT
+2026-12-01 08:48:07 | ERROR | LOG_ERROR | 3 new ERROR log line(s); latest: ORDER_REJECTED id=377 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:48:13 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: RISK_CHECK_FAILED id=378 reason=POSITION_LIMIT
+2026-12-01 08:48:16 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: RISK_CHECK_FAILED id=380 reason=POSITION_LIMIT
+2026-12-01 08:48:19 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: ORDER_REJECTED id=382 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:48:22 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=384 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:48:25 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: RISK_ENGINE_UNRESPONSIVE no heartbeat for 6481 ms
+2026-12-01 08:48:28 | CRITICAL | LOG_CRITICAL | 1 new CRITICAL log line(s); latest: FEED_DISCONNECTED primary market data feed lost
+2026-12-01 08:48:28 | ERROR | LOG_ERROR | 2 new ERROR log line(s); latest: ORDER_REJECTED id=387 reason=EXCHANGE_TIMEOUT
+2026-12-01 08:48:31 | ERROR | LOG_ERROR | 1 new ERROR log line(s); latest: MARKET_DATA_GAP symbol=ES_FUT gap_ms=2364
