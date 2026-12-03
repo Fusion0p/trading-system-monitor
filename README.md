@@ -190,4 +190,5 @@ trading-system-monitor/
 
 ## Demo output
 
-Add your own terminal captures or screenshots for scenarios A–E under `docs/` once you have run them on your machine.
+<img width="594" height="443" alt="Screenshot 2025-04-30 181146" src="https://github.com/user-attachments/assets/234bc7bf-e5e9-4cce-a3bf-ae04b1a47bc9" />
+
