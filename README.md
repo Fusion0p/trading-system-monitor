@@ -190,5 +190,6 @@ trading-system-monitor/
 
 ## Demo output
 
-<img width="594" height="443" alt="Screenshot 2025-04-30 181146" src="https://github.com/user-attachments/assets/234bc7bf-e5e9-4cce-a3bf-ae04b1a47bc9" />
+<img width="815" height="165" alt="Screenshot 2026-12-01 135240" src="https://github.com/user-attachments/assets/9ff3e358-f251-4745-ae81-d32057aa27ae" />
+
 
