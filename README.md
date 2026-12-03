@@ -191,5 +191,14 @@ trading-system-monitor/
 ## Demo output
 
 <img width="815" height="165" alt="Screenshot 2026-12-01 135240" src="https://github.com/user-attachments/assets/9ff3e358-f251-4745-ae81-d32057aa27ae" />
+<img width="1597" height="158" alt="Screenshot 2026-12-01 181234" src="https://github.com/user-attachments/assets/8d8589bc-22fd-412c-8a72-137dc2f54ff9" />
+<img width="1189" height="233" alt="Screenshot 2026-12-01 142041" src="https://github.com/user-attachments/assets/0df9fa81-939c-45b8-94f7-56e86d306f19" />
+<img width="1009" height="168" alt="Screenshot 2026-12-01 142011" src="https://github.com/user-attachments/assets/b74d31f1-f289-45bb-9a47-15237c7a9bdf" />
+<img width="1152" height="93" alt="Screenshot 2026-12-01 141822" src="https://github.com/user-attachments/assets/5fc006d7-7852-4a54-b5c4-8d30f29c6b81" />
+<img width="858" height="587" alt="Screenshot 2026-12-01 141736" src="https://github.com/user-attachments/assets/3b32adfd-8ad8-479c-930e-ff5497b5707c" />
+<img width="815" height="165" alt="Screenshot 2026-12-01 135240" src="https://github.com/user-attachments/assets/fae5c238-66a6-45f4-aec6-a88e674a3e3f" />
+<img width="966" height="472" alt="Screenshot 2026-12-01 135032" src="https://github.com/user-attachments/assets/a59b1474-30a4-44b0-a610-d9a84ca770ff" />
+<img width="1007" height="254" alt="Screenshot 2026-12-01 134942" src="https://github.com/user-attachments/assets/7896313e-980f-48aa-b66d-4b8b3c03df96" />
+<img width="1355" height="333" alt="Screenshot 2026-12-01 134922" src="https://github.com/user-attachments/assets/92c0a3d2-686a-4107-aa1d-adb964507590" />
 
 
